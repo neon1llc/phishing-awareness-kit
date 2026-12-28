@@ -4,8 +4,6 @@
 
 From [neon1](https://neon1.tech).
 
-**Status:** stable. Accuracy and source updates only, no new modules for now.
-
 ---
 
 ## What people leave with
