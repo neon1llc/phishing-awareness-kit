@@ -60,4 +60,4 @@ node tools/check.mjs    # front matter on every page, and no broken links
 
 Phishing Awareness Kit is © 2026 neon1 LLC. Keep the [NOTICE](NOTICE) file in copies and adaptations.
 
-Found something wrong or outdated? See [SECURITY.md](https://github.com/neon1llc/.github/blob/main/SECURITY.md). Want to help? See [CONTRIBUTING.md](CONTRIBUTING.md).
+Found something wrong or outdated, or have a suggestion? Send it to <hello@neon1.tech> or [report a bug](https://neon1.tech/report-bug/). Report security problems as [SECURITY.md](https://github.com/neon1llc/.github/blob/main/SECURITY.md) describes.

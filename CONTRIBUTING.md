@@ -7,6 +7,8 @@
 - Adaptations for an audience the kit doesn't serve yet, and translations.
 - Accessibility fixes: large-print versions, plain-language rewrites, and screen reader checks.
 
+Send any of these to <hello@neon1.tech> or [report a bug](https://neon1.tech/report-bug/).
+
 ## How to write here
 
 - **Respect the room.** Scams catch careful people.
